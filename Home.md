@@ -23,7 +23,28 @@ Follow the prompts. I prefer using the web authentication using the code generat
 * Open the terminal and change directory to where the repository should reside
 * Paste the commmand and [Enter]
 * Change directory to the repository name and see all the files
+* Update existing files or add new files as needed
+
+### Update the files from local file systems to your branch
+
+* Stage the files for commit: `git add *.*`
+* Review that the modified state is correct: what got modified
+* Commit the change: `git commit`
+* Add message on the VI editor interface:
+> Use arrow key to move cursor to one of the blank line (start with #) 
+> Type i (start Insert mode)
+> Press [Enter] to get an actual empty space then type the message that describe the commit
+> Press [Enter] for new line
+> Press [Esc] to end insert mode
+> Type :wq to save and quit VI editor
+> Git will process the commit
+
+* Push the commit to update/overwrite existing files on Github: `git push`
+* Refresh Github page and review the changes are visible
+
 
  
+
+
 
 
