@@ -19,6 +19,11 @@ Follow the prompts. I prefer using the web authentication using the code generat
 ### Clone existing repository to local file system
 
 * On github.com, navigate to the desired repository
-* Copy the gh command 
+* Click Code button -> Github CLI -> Copy the gh command
+* Open the terminal and change directory to where the repository should reside
+* Paste the commmand and [Enter]
+* Change directory to the repository name and see all the files
+
+ 
 
 
